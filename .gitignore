@@ -1,0 +1,14 @@
+# R
+.Rhistory
+.Rproj.user/
+.RData
+.Ruserdata
+.Rproj*
+# OS
+.DS_Store
+Thumbs.db
+# Outputs
+output/
+*.png
+*.csv
+*.pdf
